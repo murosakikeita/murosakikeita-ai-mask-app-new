@@ -1,0 +1,8 @@
+# Updated 2025-11-13 (full reset)
+streamlit
+pillow
+openai==1.14.3
+requests
+google-auth
+pdf2image
+numpy
